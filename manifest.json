@@ -1,0 +1,28 @@
+{
+  "manifest_version": 3,
+  "name": "Copy Cookies",
+  "version": "1.0.0",
+  "description": "Copy the active tab's cookies to the clipboard as name=value lines.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "copy-cookies@alpastx.local",
+      "strict_min_version": "128.0",
+      "data_collection_permissions": {
+        "required": ["none"]
+      }
+    }
+  },
+  "permissions": ["cookies", "tabs", "clipboardWrite"],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "scripts": ["lib/cookies.js", "background.js"]
+  },
+  "action": {
+    "default_title": "Copy cookies for this site",
+    "default_icon": "icons/icon.svg"
+  },
+  "icons": {
+    "48": "icons/icon.svg",
+    "96": "icons/icon.svg"
+  }
+}
