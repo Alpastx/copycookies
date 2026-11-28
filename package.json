@@ -1,0 +1,7 @@
+{
+  "name": "copy-cookies",
+  "private": true,
+  "scripts": {
+    "test": "node --test"
+  }
+}
